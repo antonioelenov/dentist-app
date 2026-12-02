@@ -22,6 +22,10 @@ The full specification is in [docs/spec.md](docs/spec.md).
 - **Database:** PostgreSQL
 - **Frontend:** Thymeleaf, HTML, CSS
 
+## Database
+
+![ER diagram](docs/er-diagram.png)
+
 ## How to run
 
 _Coming soon._
